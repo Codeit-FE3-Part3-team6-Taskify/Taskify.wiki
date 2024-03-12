@@ -7,4 +7,4 @@ figma 시안 : [Link](https://www.figma.com/file/duRdnTqTeenOrKYOX1Byk6/%ED%95%A
 
 Swagger 문서 : [Link](https://sp-taskify-api.vercel.app/docs/#/)
 
-21일까지는 모든 요구사항을 구현합시다! 화이팅!
+21일까지는 모든 요구사항을 구현합시다! 파이팅!
